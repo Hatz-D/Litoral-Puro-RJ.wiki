@@ -89,3 +89,32 @@
 
 <br>
 
+## Especificação de caso de uso
+### Identificador: UC06
+### Nome: Visualizar publicações e comentários no blog
+### Atores: Usuários
+### Sumário: O usuário acessa o website na página de blog. Nessa página, o usuário poderá visualizar todas as publicações e comentários feitos por outros usuários no blog
+### Pré-Condição: n/a
+### Pós-Condição: n/a
+### Pontos de Inclusão: 
+### Pontos de Extensão: 
+
+## Fluxo Principal
+### Ações do Ator: 1. Usuário acessa página do blog 3. Usuário navega através dos posts do blog e clica em um post
+### Ações do Sistema: 2. Sistema apresenta tela inicial do blog ao usuário 4. Sistema apresenta o conteúdo do post ao usuário, assim como os seus comentários. Fim de caso de uso
+
+<br>
+
+## Especificação de caso de uso
+### Identificador: UC07
+### Nome: Criar publicações e comentários no blog
+### Atores: Usuários
+### Sumário: O usuário acessa o website na página de blog. Nessa página, o usuário poderá criar uma nova publicação ou comentar em publicações já existentes
+### Pré-Condição: O usuário está logado no website
+### Pós-Condição: Uma nova publicação ou comentário é adicionado ao blog
+### Pontos de Inclusão: 
+### Pontos de Extensão: Visualizar publicações e comentários no blog
+
+## Fluxo Principal
+### Ações do Ator: 1. Usuário acessa página do blog 3. Usuário clica para criar uma nova publicação
+### Ações do Sistema: 2. Sistema apresenta tela inicial do blog ao usuário 4. Sistema apresenta o conteúdo do post ao usuário, assim como os seus comentários. Fim de caso de uso
