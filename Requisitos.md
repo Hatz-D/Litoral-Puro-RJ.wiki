@@ -17,6 +17,7 @@
 * O sistema deverá possuir um desempenho bom em tempo de resposta;
 * O sistema deverá possuir princípios de segurança de dados e autenticação;
 * O sistema deverá possuir uma usabilidade clara e simples;
+* Os microsserviços do sistema deverão se comunicar através de APIs;
 
 ### Observação
 Não há problema em os serviços compartilharem o mesmo servidor de banco de dados físico. O problema ocorre quando os serviços compartilham o mesmo esquema ou a leitura e a gravação para o mesmo conjunto de tabelas de banco de dados.
