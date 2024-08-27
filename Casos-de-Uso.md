@@ -118,6 +118,6 @@
 ## Fluxo Principal
 ### Ações do Ator: 1. Usuário acessa página do blog 3. Usuário clica para criar uma nova publicação no blog 5. Usuário insere o conteúdo do post, como texto ou imagens 6. Usuário clica em postar publicação
 ### Ações do Sistema: 2. Sistema apresenta tela inicial do blog ao usuário 4. Sistema apresenta tela de criação de post no blog 7. Sistema posta a publicação criada pelo usuário. 8. Sistema mostra mensagem de post criado com sucesso. Fim de caso de uso
-##Fluxo Alternativo
+## Fluxo Alternativo
 ### Ações do Ator: 1. Usuário acessa página do blog 3. Usuário navega através dos posts do blog e clica em um post 5. Usuário clica no campo de texto para publicar um comentário e digita o comentário 6. Usuário clica em publica comentário
 ### Ações do Sistema: 2. Sistema apresenta tela inicial do blog ao usuário 4. Sistema apresenta o conteúdo do post ao usuário, assim como os seus comentários 7. Sistema publica o comentário criado pelo usuário 8. Sistema mostra tela de comentário publicado com sucesso. Fim de caso de uso
