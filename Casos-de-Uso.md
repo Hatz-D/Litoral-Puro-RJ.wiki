@@ -23,7 +23,7 @@
 ### Pré-Condição: O usuário estar logado
 ### Pós-Condição: O usuário será subscrito nas praias selecionadas
 ### Pontos de Inclusão: 
-### Pontos de Extensão: 
+### Pontos de Extensão: Visualizar status de balneabilidade de praias
 
 ## Fluxo Principal
 ### Ações do Ator: 1. Usuário acessa página de subscrição de praias 3. Usuário seleciona as praias que deseja receber notificações e confirma as mudanças feitas
