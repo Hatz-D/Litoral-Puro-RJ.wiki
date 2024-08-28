@@ -37,22 +37,6 @@
 
 ## Especificação de caso de uso
 ### Identificador: UC03
-### Nome: Interação com o mapa de praias
-### Atores: Usuários
-### Sumário: O usuário acessa o website na página de interação com o mapa de praias. Nessa página, o usuário poderá visualizar o status de balneabilidade das praias do litoral do RJ através de um mapa interativo
-### Pré-Condição: n/a
-### Pós-Condição: n/a
-### Pontos de Inclusão: 
-### Pontos de Extensão: 
-
-## Fluxo Principal
-### Ações do Ator: 1. Usuário acessa página de interação com o mapa de praias 3. Usuário interage com o mapa interativo e seleciona praias para visualizar os status das praias selecionadas
-### Ações do Sistema: 2. Sistema apresenta tela de interação com o mapa 4. Sistema apresenta informações relativas à praia selecionada. Fim de caso de uso
-
-<br>
-
-## Especificação de caso de uso
-### Identificador: UC04
 ### Nome: Visualizar o status de balneabilidade de praias
 ### Atores: Usuários
 ### Sumário: O usuário acessa o website na página de visualização do status de praias. Nessa página, o usuário poderá visualizar o status de balneabilidade das praias do litoral do RJ através de uma lista com os nomes das praias e os municípios correspondentes
@@ -71,7 +55,7 @@
 <br>
 
 ## Especificação de caso de uso
-### Identificador: UC05
+### Identificador: UC04
 ### Nome: Login no website
 ### Atores: Usuários
 ### Sumário: O usuário acessa o website na página de login. Nessa página, o usuário poderá inserir as suas credenciais de login, como e-mail e senha
@@ -90,7 +74,7 @@
 <br>
 
 ## Especificação de caso de uso
-### Identificador: UC06
+### Identificador: UC05
 ### Nome: Visualizar publicações e comentários no blog
 ### Atores: Usuários
 ### Sumário: O usuário acessa o website na página de blog. Nessa página, o usuário poderá visualizar todas as publicações e comentários feitos por outros usuários no blog
@@ -106,7 +90,7 @@
 <br>
 
 ## Especificação de caso de uso
-### Identificador: UC07
+### Identificador: UC06
 ### Nome: Criar publicações e comentários no blog
 ### Atores: Usuários
 ### Sumário: O usuário acessa o website na página de blog. Nessa página, o usuário poderá criar uma nova publicação ou comentar em publicações já existentes
