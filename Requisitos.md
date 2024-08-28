@@ -10,6 +10,9 @@
 * O sistema deverá disponibilizar uma interface com o usuário através de um website;
 * O sistema deverá disponibilizar um mapa interativo do Rio de Janeiro e suas praias com os respectivos status de balneabilidade;
 * O sistema deverá disponibilizar os status de balneabilidade das praias do Rio de Janeiro;
+* O sistema deverá disponibilizar um blog para interação com os usuários;
+* O sistema deverá permitir que os usuários publiquem posts no blog;
+* O sistema deverá permitir que os usuários publiquem comentários no blog;
 
 ## Não Funcionais
 * O sistema deverá apresentar alta disponibilidade;
