@@ -20,4 +20,12 @@
 
 <img src="https://raw.githubusercontent.com/Hatz-D/Litoral-Puro-RJ/main/src/png/Login-Website.png">
 
+### Criar Post Blog
+
+<img src="https://github.com/Hatz-D/Litoral-Puro-RJ/blob/main/src/png/Criar-Publicacao.png">
+
+### Visualizar Post Blog
+
+<img src="https://github.com/Hatz-D/Litoral-Puro-RJ/blob/main/src/png/Visualizar-Post.png">
+
 ## Diagrama de Domínio
