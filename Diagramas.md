@@ -1,6 +1,6 @@
 ## Diagrama de Casos de Uso
 
-<img src="https://raw.githubusercontent.com/Hatz-D/Litoral-Puro-RJ/main/src/diagrama-casos-de-uso.jpeg">
+<img src="https://raw.githubusercontent.com/Hatz-D/Litoral-Puro-RJ/main/src/png/casosdeuso.png">
 
 ## Diagramas de Sequência
 
@@ -29,3 +29,13 @@
 <img src="https://github.com/Hatz-D/Litoral-Puro-RJ/blob/main/src/png/Visualizar-Post.png">
 
 ## Diagrama de Domínio
+
+<img src="">
+
+## Diagrama de Arquitetura
+
+<img src="https://raw.githubusercontent.com/Hatz-D/Litoral-Puro-RJ/main/src/png/ArquiteturaUML.png">
+
+<img src="https://raw.githubusercontent.com/Hatz-D/Litoral-Puro-RJ/main/src/png/Arquitetura.png">
+
+<img src="https://raw.githubusercontent.com/Hatz-D/Litoral-Puro-RJ/main/src/png/Software.png">
