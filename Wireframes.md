@@ -1,6 +1,6 @@
 # Wireframes
 
-É possível navegar pelo protótipo através do Figma no seguinte link: <a href="https://www.figma.com/design/ThWXEuwtRm20Td6aunABD3/Litoral-Puro-SP?node-id=0-1&t=mcngT9rzQoDaMut5-1" target="_blank">Figma</a>
+É possível navegar pelo protótipo através do Figma no seguinte link: <a href="https://www.figma.com/design/ThWXEuwtRm20Td6aunABD3/Litoral-Puro-SP?node-id=0-1&t=mcngT9rzQoDaMut5-1">Figma</a>
 
 ## Mapa de Praias
 
