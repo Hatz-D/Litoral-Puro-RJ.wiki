@@ -6,6 +6,7 @@
 <li> 💻 <a href="https://github.com/Hatz-D/Litoral-Puro-RJ/wiki/Requisitos">Requisitos</a></li>
 <li> 🛠️ <a href="https://github.com/Hatz-D/Litoral-Puro-RJ/wiki/Casos-de-Uso">Casos de Uso</a></li>
 <li> 🛠️ <a href="https://github.com/Hatz-D/Litoral-Puro-RJ/wiki/Diagramas">Diagramas</a></li>
+<li> 🤖 <a href="https://github.com/Hatz-D/Litoral-Puro-RJ/wiki/Wireframes"Wireframes</a></li>
 </ul>
 
 <hr>
