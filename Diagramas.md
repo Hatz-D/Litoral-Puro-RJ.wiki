@@ -1,6 +1,6 @@
 ## Diagrama de Casos de Uso
 
-<img src="https://raw.githubusercontent.com/Hatz-D/Litoral-Puro-RJ/main/src/png/casosdeuso.png">
+<img src="https://github.com/Hatz-D/Litoral-Puro-RJ/blob/main/src/png/Diagrama%20de%20Caso%20de%20Uso.png">
 
 ## Diagramas de Sequência
 
