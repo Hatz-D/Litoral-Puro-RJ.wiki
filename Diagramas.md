@@ -26,6 +26,8 @@
 
 ### Visualizar Post Blog
 
+<img src="https://github.com/Hatz-D/Litoral-Puro-RJ/blob/main/src/png/Visualizar-Post.png">
+
 
 ## Diagrama de Domínio
 
